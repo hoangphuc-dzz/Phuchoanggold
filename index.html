@@ -5,263 +5,71 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="HOÀNG PHÚC NETWORK - Trung tâm hướng dẫn cài đặt DNS trên iPhone.">
+<meta name="description" content="HOÀNG PHÚC NETWORK - DNS Installation Center">
 <title>HOÀNG PHÚC NETWORK | DNS CENTER</title>
 
 <style>
 :root {
-  --gold: #e9c66b;
-  --gold2: #b88b32;
-  --bg: #080808;
-  --card: #141414;
-  --muted: #aaa;
-  --border: rgba(233,198,107,.22);
+  --gold:#e9c66b;
+  --gold2:#b88b32;
+  --bg:#080808;
+  --card:#151515;
+  --muted:#aaa;
+  --border:rgba(233,198,107,.24);
 }
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(circle at 50% 0%,#30230d 0,transparent 35%),var(--bg);
+  color:white;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.6;
 }
-
-body {
-  background:
-    radial-gradient(circle at 50% 0%, #30230d 0, transparent 35%),
-    var(--bg);
-  color: #fff;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  line-height: 1.6;
+.container{width:min(100% - 30px,850px);margin:auto}
+header{text-align:center;padding:25px 0;border-bottom:1px solid var(--border)}
+.logo{color:var(--gold);font-size:21px;font-weight:900;letter-spacing:2px}
+.sublogo{color:var(--muted);font-size:10px;letter-spacing:4px}
+.hero{text-align:center;padding:55px 10px 35px}
+.tag{display:inline-block;border:1px solid var(--border);color:var(--gold);border-radius:30px;padding:6px 15px;font-size:11px;letter-spacing:2px;margin-bottom:18px}
+h1{font-size:clamp(27px,7vw,43px);line-height:1.2;margin-bottom:15px}
+.gold{color:var(--gold)}
+.hero p{color:var(--muted);max-width:550px;margin:auto;font-size:14px}
+.section{
+  background:linear-gradient(145deg,#191919,#101010);
+  border:1px solid var(--border);border-radius:19px;
+  padding:22px;margin:20px 0;box-shadow:0 10px 35px #0005;
 }
-
-.container {
-  width: min(100% - 30px, 850px);
-  margin: auto;
+.section h2{font-size:19px;margin-bottom:7px}
+.section-desc{color:var(--muted);font-size:13px;margin-bottom:17px}
+.video-box{overflow:hidden;border-radius:13px;background:#000;border:1px solid var(--border)}
+video{display:block;width:100%;max-height:480px;background:#000}
+.video-note{color:var(--muted);font-size:12px;margin-top:10px}
+.step{display:flex;gap:13px;align-items:flex-start;padding:15px 0;border-bottom:1px solid #ffffff12}
+.step:last-child{border-bottom:0}
+.step input{width:19px;height:19px;accent-color:var(--gold);flex-shrink:0;margin-top:4px}
+.step strong{display:block;font-size:14px}
+.step p{color:var(--muted);font-size:12px;margin-top:3px}
+.progress-track{height:9px;background:#292929;border-radius:20px;overflow:hidden;margin:15px 0 8px}
+.progress-bar{width:0;height:100%;background:linear-gradient(90deg,var(--gold2),#ffe8a0);border-radius:20px;transition:width .3s}
+.progress-text{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.warning{border-color:#80602a;background:linear-gradient(120deg,#241b0d,#14110b)}
+.warning h2{color:var(--gold)}
+.warning p{color:#d3c8ad;font-size:13px}
+.faq-item{border-bottom:1px solid #ffffff15;padding:14px 0}
+.faq-item:last-child{border-bottom:0}
+.faq-item summary{cursor:pointer;font-size:14px;font-weight:700}
+.faq-item p{color:var(--muted);font-size:13px;margin-top:9px}
+.support{text-align:center;background:linear-gradient(135deg,#33260e,#17130c)}
+.zalo-btn{
+  display:inline-block;margin-top:15px;padding:12px 24px;
+  background:linear-gradient(135deg,#ffe8a0,#c99b40);
+  color:#171006;font-weight:900;border-radius:30px;text-decoration:none;font-size:14px;
 }
-
-header {
-  padding: 25px 0;
-  border-bottom: 1px solid var(--border);
-  text-align: center;
+footer{text-align:center;padding:30px 10px 90px;color:#777;font-size:11px}
+footer strong{color:var(--gold)}
+.floating-zalo{
+  position:fixed;right:17px;bottom:20px;background:#087be5;color:white;
+  padding:12px 17px;border-radius:40px;text-decoration:none;
+  font-size:13px;font-weight:800;box-shadow:0 5px 20px #0009;z-index:10;
 }
-
-.logo {
-  color: var(--gold);
-  font-size: 21px;
-  font-weight: 900;
-  letter-spacing: 2px;
-}
-
-.sublogo {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 4px;
-}
-
-.hero {
-  text-align: center;
-  padding: 55px 10px 35px;
-}
-
-.tag {
-  display: inline-block;
-  border: 1px solid var(--border);
-  color: var(--gold);
-  border-radius: 30px;
-  padding: 6px 15px;
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-bottom: 18px;
-}
-
-h1 {
-  font-size: clamp(27px, 7vw, 43px);
-  line-height: 1.2;
-  margin-bottom: 15px;
-}
-
-.gold {
-  color: var(--gold);
-}
-
-.hero p {
-  color: var(--muted);
-  max-width: 550px;
-  margin: auto;
-  font-size: 14px;
-}
-
-.section {
-  background: linear-gradient(145deg, #191919, #101010);
-  border: 1px solid var(--border);
-  border-radius: 19px;
-  padding: 22px;
-  margin: 20px 0;
-  box-shadow: 0 10px 35px #0005;
-}
-
-.section h2 {
-  font-size: 19px;
-  margin-bottom: 7px;
-}
-
-.section-desc {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 17px;
-}
-
-.video-box {
-  overflow: hidden;
-  border-radius: 13px;
-  background: #000;
-  border: 1px solid var(--border);
-}
-
-video {
-  display: block;
-  width: 100%;
-  max-height: 480px;
-  background: #000;
-}
-
-.video-note {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 10px;
-}
-
-.step {
-  display: flex;
-  gap: 13px;
-  align-items: flex-start;
-  padding: 15px 0;
-  border-bottom: 1px solid #ffffff12;
-}
-
-.step:last-child {
-  border-bottom: 0;
-}
-
-.step input {
-  width: 19px;
-  height: 19px;
-  accent-color: var(--gold);
-  flex-shrink: 0;
-  margin-top: 4px;
-}
-
-.step strong {
-  display: block;
-  font-size: 14px;
-}
-
-.step p {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 3px;
-}
-
-.progress-track {
-  height: 9px;
-  background: #292929;
-  border-radius: 20px;
-  overflow: hidden;
-  margin: 15px 0 8px;
-}
-
-.progress-bar {
-  width: 0;
-  height: 100%;
-  background: linear-gradient(90deg, var(--gold2), #ffe8a0);
-  border-radius: 20px;
-  transition: width .3s;
-}
-
-.progress-text {
-  display: flex;
-  justify-content: space-between;
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.warning {
-  border-color: #80602a;
-  background: linear-gradient(120deg, #241b0d, #14110b);
-}
-
-.warning h2 {
-  color: var(--gold);
-}
-
-.warning p {
-  color: #d3c8ad;
-  font-size: 13px;
-}
-
-.faq-item {
-  border-bottom: 1px solid #ffffff15;
-  padding: 14px 0;
-}
-
-.faq-item:last-child {
-  border-bottom: 0;
-}
-
-.faq-item summary {
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.faq-item p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 9px;
-}
-
-.support {
-  text-align: center;
-  background: linear-gradient(135deg, #33260e, #17130c);
-}
-
-.zalo-btn {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 12px 24px;
-  background: linear-gradient(135deg, #ffe8a0, #c99b40);
-  color: #171006;
-  font-weight: 900;
-  border-radius: 30px;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-footer {
-  text-align: center;
-  padding: 30px 10px 90px;
-  color: #777;
-  font-size: 11px;
-}
-
-footer strong {
-  color: var(--gold);
-}
-
-.floating-zalo {
-  position: fixed;
-  right: 17px;
-  bottom: 20px;
-  background: #087be5;
-  color: #fff;
-  padding: 12px 17px;
-  border-radius: 40px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 800;
-  box-shadow: 0 5px 20px #0009;
-  z-index: 10;
-}
-
 </style>
 </head>
 
@@ -276,144 +84,110 @@ footer strong {
 
 <main class="container">
 
-  <section class="hero">
-    <div class="tag">PREMIUM SUPPORT CENTER</div>
-    <h1>HƯỚNG DẪN CÀI ĐẶT<br><span class="gold">DNS TRÊN IPHONE</span></h1>
-    <p>
-      Hướng dẫn từng bước cài đặt và kiểm tra cấu hình DNS
-      trên thiết bị iPhone của bạn.
-    </p>
-  </section>
+<section class="hero">
+  <div class="tag">PREMIUM GOLD SUPPORT</div>
+  <h1>HƯỚNG DẪN CÀI ĐẶT<br><span class="gold">DNS TRÊN IPHONE</span></h1>
+  <p>Trung tâm hướng dẫn cài đặt và kiểm tra cấu hình DNS trên thiết bị iPhone.</p>
+</section>
 
-  <section class="section">
-    <h2>01. VIDEO HƯỚNG DẪN</h2>
-    <p class="section-desc">
-      Xem video trước khi thực hiện các bước cài đặt.
-    </p>
+<section class="section">
+  <h2>01. VIDEO HƯỚNG DẪN</h2>
+  <p class="section-desc">Vui lòng xem video trước khi thực hiện.</p>
 
-    <div class="video-box">
-      <video controls playsinline preload="metadata">
-        <source src="huongdan.mp4" type="video/mp4">
-        Trình duyệt của bạn không hỗ trợ video.
-      </video>
-    </div>
+  <div class="video-box">
+    <video controls playsinline preload="metadata">
+      <source src="huongdan.mp4.mov" type="video/quicktime">
+      Trình duyệt không hỗ trợ phát video.
+    </video>
+  </div>
 
-    <p class="video-note">
-      Nếu video không phát được, hãy kiểm tra tên file và định dạng MP4.
-    </p>
-  </section>
+  <p class="video-note">Video hướng dẫn dành cho khách hàng HOÀNG PHÚC NETWORK.</p>
+</section>
 
-  <section class="section">
-    <h2>02. CÁC BƯỚC THỰC HIỆN</h2>
-    <p class="section-desc">
-      Đánh dấu từng bước sau khi bạn đã hoàn thành.
-    </p>
+<section class="section">
+  <h2>02. TIẾN TRÌNH CÀI ĐẶT</h2>
+  <p class="section-desc">Đánh dấu sau khi hoàn thành từng bước.</p>
 
-    <div id="steps">
-      <label class="step">
-        <input type="checkbox">
-        <span>
-          <strong>Bước 1: Kiểm tra thiết bị</strong>
-          <p>Đảm bảo iPhone đang sử dụng kết nối mạng ổn định.</p>
-        </span>
-      </label>
+  <div id="steps">
+    <label class="step">
+      <input type="checkbox">
+      <span><strong>Bước 1: Kiểm tra thiết bị</strong><p>Đảm bảo iPhone có kết nối Internet ổn định.</p></span>
+    </label>
+    <label class="step">
+      <input type="checkbox">
+      <span><strong>Bước 2: Xem video hướng dẫn</strong><p>Quan sát kỹ các thao tác trong video.</p></span>
+    </label>
+    <label class="step">
+      <input type="checkbox">
+      <span><strong>Bước 3: Kiểm tra cấu hình DNS</strong><p>Chỉ sử dụng cấu hình từ nguồn đáng tin cậy.</p></span>
+    </label>
+    <label class="step">
+      <input type="checkbox">
+      <span><strong>Bước 4: Kiểm tra kết nối</strong><p>Kiểm tra hoạt động mạng sau khi hoàn tất.</p></span>
+    </label>
+  </div>
 
-      <label class="step">
-        <input type="checkbox">
-        <span>
-          <strong>Bước 2: Xem kỹ video</strong>
-          <p>Quan sát và đọc kỹ hướng dẫn trước khi cài đặt.</p>
-        </span>
-      </label>
+  <div class="progress-track">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <div class="progress-text">
+    <span>Tiến độ hoàn thành</span>
+    <strong id="progressText">0%</strong>
+  </div>
+</section>
 
-      <label class="step">
-        <input type="checkbox">
-        <span>
-          <strong>Bước 3: Kiểm tra cấu hình DNS</strong>
-          <p>Chỉ sử dụng cấu hình từ nhà cung cấp đáng tin cậy.</p>
-        </span>
-      </label>
+<section class="section warning">
+  <h2>03. CẢNH BÁO DNS</h2>
+  <p>
+    • Chỉ cài đặt cấu hình DNS từ nguồn đã xác minh.<br>
+    • Không cài hồ sơ lạ hoặc cấp quyền không rõ mục đích.<br>
+    • DNS không tự cấp quyền Locket Gold. Quyền Gold phụ thuộc vào tài khoản và dịch vụ Locket.<br>
+    • Nếu không rõ nguồn gốc cấu hình, hãy liên hệ bộ phận hỗ trợ trước khi cài đặt.
+  </p>
+</section>
 
-      <label class="step">
-        <input type="checkbox">
-        <span>
-          <strong>Bước 4: Kiểm tra kết nối</strong>
-          <p>Kiểm tra mạng và hoạt động của thiết bị sau khi cài đặt.</p>
-        </span>
-      </label>
-    </div>
+<section class="section">
+  <h2>04. THỜI HẠN SỬ DỤNG</h2>
+  <p class="section-desc">
+    Vui lòng kiểm tra thời hạn được cung cấp trong thông tin đơn hàng.
+  </p>
+  <p style="color:var(--gold);font-weight:bold">
+    Thời hạn: Theo thông tin xác nhận đơn hàng
+  </p>
+</section>
 
-    <div class="progress-track">
-      <div class="progress-bar" id="progressBar"></div>
-    </div>
+<section class="section">
+  <h2>05. CÂU HỎI THƯỜNG GẶP</h2>
 
-    <div class="progress-text">
-      <span>Tiến độ hoàn thành</span>
-      <strong id="progressText">0%</strong>
-    </div>
-  </section>
+  <details class="faq-item">
+    <summary>DNS là gì?</summary>
+    <p>DNS là hệ thống giúp chuyển đổi tên miền thành địa chỉ IP để thiết bị tìm đến máy chủ trên Internet.</p>
+  </details>
 
-  <section class="section warning">
-    <h2>03. LƯU Ý QUAN TRỌNG</h2>
-    <p>
-      • Chỉ cài cấu hình DNS từ nguồn mà bạn xác minh được.<br>
-      • Không cài hồ sơ lạ hoặc cấp quyền không rõ mục đích.<br>
-      • DNS không tự cấp quyền sử dụng Locket Gold; quyền Gold
-      phụ thuộc vào tài khoản và dịch vụ Locket.<br>
-      • Nếu không rõ nguồn gốc cấu hình, hãy liên hệ nhà cung cấp
-      để được giải thích trước khi cài đặt.
-    </p>
-  </section>
+  <details class="faq-item">
+    <summary>Cài DNS có làm mất dữ liệu không?</summary>
+    <p>Thay đổi DNS thông thường không xóa dữ liệu cá nhân, nhưng cấu hình không đáng tin cậy có thể ảnh hưởng đến kết nối và quyền riêng tư.</p>
+  </details>
 
-  <section class="section">
-    <h2>04. CÂU HỎI THƯỜNG GẶP</h2>
+  <details class="faq-item">
+    <summary>Video không phát được thì sao?</summary>
+    <p>Kiểm tra xem file huongdan.mp4.mov đã được tải lên cùng thư mục với index.html chưa.</p>
+  </details>
 
-    <details class="faq-item">
-      <summary>DNS là gì?</summary>
-      <p>
-        DNS là hệ thống giúp chuyển đổi tên miền thành địa chỉ IP
-        để thiết bị có thể tìm đến máy chủ trên Internet.
-      </p>
-    </details>
+  <details class="faq-item">
+    <summary>Không cài đặt được thì liên hệ ai?</summary>
+    <p>Liên hệ bộ phận hỗ trợ qua Zalo để được hướng dẫn.</p>
+  </details>
+</section>
 
-    <details class="faq-item">
-      <summary>Cài DNS có làm mất dữ liệu không?</summary>
-      <p>
-        Việc thay đổi DNS thông thường không xóa dữ liệu cá nhân,
-        nhưng cấu hình không đáng tin cậy có thể ảnh hưởng đến
-        kết nối hoặc quyền riêng tư.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Video không phát được thì làm sao?</summary>
-      <p>
-        Kiểm tra xem file huongdan.mp4 đã được tải lên cùng thư mục
-        với index.html chưa.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Không cài đặt được thì liên hệ ai?</summary>
-      <p>
-        Bạn có thể liên hệ bộ phận hỗ trợ qua nút Zalo bên dưới.
-      </p>
-    </details>
-  </section>
-
-  <section class="section support">
-    <h2>HOÀNG PHÚC NETWORK</h2>
-    <p class="section-desc">
-      Trung tâm hỗ trợ và giải đáp thắc mắc.
-    </p>
-    <p>Hỗ trợ qua Zalo: <strong class="gold">0946871080</strong></p>
-    <a class="zalo-btn"
-       href="https://zalo.me/0946871080"
-       target="_blank"
-       rel="noopener">
-      LIÊN HỆ HỖ TRỢ ZALO
-    </a>
-  </section>
+<section class="section support">
+  <h2>HOÀNG PHÚC NETWORK</h2>
+  <p class="section-desc">TRUNG TÂM HỖ TRỢ KHÁCH HÀNG</p>
+  <p>Zalo hỗ trợ: <strong class="gold">0946871080</strong></p>
+  <a class="zalo-btn" href="https://zalo.me/0946871080" target="_blank" rel="noopener">
+    LIÊN HỆ ZALO NGAY
+  </a>
+</section>
 
 </main>
 
@@ -423,10 +197,7 @@ footer strong {
   © 2026 By Hoàng Phúc. All rights reserved.
 </footer>
 
-<a class="floating-zalo"
-   href="https://zalo.me/0946871080"
-   target="_blank"
-   rel="noopener">
+<a class="floating-zalo" href="https://zalo.me/0946871080" target="_blank" rel="noopener">
   ZALO HỖ TRỢ
 </a>
 
@@ -449,9 +220,7 @@ function updateProgress() {
   );
 }
 
-const saved = JSON.parse(
-  localStorage.getItem('hp_dns_progress') || '[]'
-);
+const saved = JSON.parse(localStorage.getItem('hp_dns_progress') || '[]');
 
 checkboxes.forEach((item, index) => {
   item.checked = saved[index] === true;
@@ -463,4 +232,3 @@ updateProgress();
 
 </body>
 </html>
-
